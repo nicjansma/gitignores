@@ -120,6 +120,7 @@ local.properties
 .vscode-server/
 .vscode-remote-containers/
 .vscode-shared/
+.config/Code/agent-host/local-endpoint
 
 # Build Output
 eslint.xml
