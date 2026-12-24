@@ -143,6 +143,7 @@ kubeconfig
 .netrc
 *.crl
 .gnupg/
+.smbcredentials*
 
 # Terraform
 **/.terraform
