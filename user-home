@@ -102,6 +102,7 @@ build/
 coverage/
 node_modules/
 vendor/
+.cpan/
 
 # Eclipse project files
 .project
